@@ -1,3 +1,3 @@
-Changes since 1.8.8..
+Changes since 1.8.9..
 
-* 78431bf 2026-08-13 21:11:26 -0700 -  (HEAD -> master, tag: 1.8.8, origin/master) Fixing MouseIsOver deprecation. <opussf>
+* 968c9f5 2026-09-19 15:55:27 -0700 -  (HEAD -> master, tag: 1.8.9, origin/master, develop) Track housing items. <opussf>
