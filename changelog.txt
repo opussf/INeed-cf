@@ -1,4 +1,3 @@
-Changes since 1.8.11..
+Changes since 1.8.12..
 
-* d09cff5 2026-10-13 15:14:19 -0700 -  (HEAD -> master, tag: 1.8.11, origin/master) Merge branch '120105' <opussf>
-* 634ebb7 2026-10-13 15:13:03 -0700 -  (120105) GetItemInfo moved to C_Item, and GetCoinTextureString moved to C_CurrencyInfo <opussf>
+* d44c761 2026-12-01 18:15:29 -0800 -  (HEAD -> master, tag: 1.8.12, origin/master) 120107 <opussf>
